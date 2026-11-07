@@ -29,3 +29,5 @@ objects\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
 objects\main.o: ../Core/Inc/i2c.h
 objects\main.o: ../Core/Inc/gpio.h
 objects\main.o: ../Core/Inc/oled.h
+objects\main.o: ../Core/Inc/font.h
+objects\main.o: D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
