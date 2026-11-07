@@ -1,6 +1,0 @@
---c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include
--I.\RTE\_02-________
--ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include
--ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include
--D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB
--o 02-步进电机\oled.o --omf_browse 02-步进电机\oled.crf --depend 02-步进电机\oled.d "..\Core\Src\oled.c"
