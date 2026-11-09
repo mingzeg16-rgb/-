@@ -29,6 +29,8 @@ objects\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
 objects\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
 objects\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h
 objects\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+objects\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
+objects\oled.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
 objects\oled.o: ../Core/Inc/i2c.h
 objects\oled.o: D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
 objects\oled.o: D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
