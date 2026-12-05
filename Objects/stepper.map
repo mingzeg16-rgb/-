@@ -1629,48 +1629,48 @@ Image Symbol Table
     i.OLED_PrintASCIIChar                    0x080025b8   Section        0  oled.o(i.OLED_PrintASCIIChar)
     i.OLED_PrintASCIIString                  0x080025d8   Section        0  oled.o(i.OLED_PrintASCIIString)
     i.OLED_Send                              0x08002608   Section        0  oled.o(i.OLED_Send)
-    i.OLED_SendCmd                           0x08002624   Section        0  oled.o(i.OLED_SendCmd)
-    i.OLED_SetBits                           0x08002634   Section        0  oled.o(i.OLED_SetBits)
-    i.OLED_SetBits_Fine                      0x0800267c   Section        0  oled.o(i.OLED_SetBits_Fine)
-    i.OLED_SetBlock                          0x080026e4   Section        0  oled.o(i.OLED_SetBlock)
-    i.OLED_SetByte_Fine                      0x0800276c   Section        0  oled.o(i.OLED_SetByte_Fine)
-    i.OLED_ShowFrame                         0x080027b4   Section        0  oled.o(i.OLED_ShowFrame)
-    i.PendSV_Handler                         0x080027fc   Section        0  stm32f1xx_it.o(i.PendSV_Handler)
-    i.SPI_EndRxTxTransaction                 0x080027fe   Section        0  stm32f1xx_hal_spi.o(i.SPI_EndRxTxTransaction)
-    SPI_EndRxTxTransaction                   0x080027ff   Thumb Code    52  stm32f1xx_hal_spi.o(i.SPI_EndRxTxTransaction)
-    i.SPI_WaitFlagStateUntilTimeout          0x08002834   Section        0  stm32f1xx_hal_spi.o(i.SPI_WaitFlagStateUntilTimeout)
-    SPI_WaitFlagStateUntilTimeout            0x08002835   Thumb Code   180  stm32f1xx_hal_spi.o(i.SPI_WaitFlagStateUntilTimeout)
-    i.SVC_Handler                            0x080028ec   Section        0  stm32f1xx_it.o(i.SVC_Handler)
-    i.StartPulses                            0x080028f0   Section        0  menu_app.o(i.StartPulses)
-    StartPulses                              0x080028f1   Thumb Code   118  menu_app.o(i.StartPulses)
-    i.SysTick_Handler                        0x08002978   Section        0  stm32f1xx_it.o(i.SysTick_Handler)
-    i.SystemClock_Config                     0x0800297c   Section        0  main.o(i.SystemClock_Config)
-    i.SystemInit                             0x080029da   Section        0  system_stm32f1xx.o(i.SystemInit)
-    i.TIM1_UP_IRQHandler                     0x080029dc   Section        0  stm32f1xx_it.o(i.TIM1_UP_IRQHandler)
-    i.TIM_Base_SetConfig                     0x080029e8   Section        0  stm32f1xx_hal_tim.o(i.TIM_Base_SetConfig)
-    i.TIM_CCxChannelCmd                      0x08002a60   Section        0  stm32f1xx_hal_tim.o(i.TIM_CCxChannelCmd)
-    i.TIM_OC1_SetConfig                      0x08002a7c   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC1_SetConfig)
-    TIM_OC1_SetConfig                        0x08002a7d   Thumb Code    74  stm32f1xx_hal_tim.o(i.TIM_OC1_SetConfig)
-    i.TIM_OC2_SetConfig                      0x08002acc   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC2_SetConfig)
-    i.TIM_OC3_SetConfig                      0x08002b24   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC3_SetConfig)
-    TIM_OC3_SetConfig                        0x08002b25   Thumb Code    82  stm32f1xx_hal_tim.o(i.TIM_OC3_SetConfig)
-    i.TIM_OC4_SetConfig                      0x08002b7c   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC4_SetConfig)
-    TIM_OC4_SetConfig                        0x08002b7d   Thumb Code    64  stm32f1xx_hal_tim.o(i.TIM_OC4_SetConfig)
-    i.UsageFault_Handler                     0x08002bc0   Section        0  stm32f1xx_it.o(i.UsageFault_Handler)
-    i.__NVIC_SetPriority                     0x08002bc2   Section        0  stm32f1xx_hal_cortex.o(i.__NVIC_SetPriority)
-    __NVIC_SetPriority                       0x08002bc3   Thumb Code    32  stm32f1xx_hal_cortex.o(i.__NVIC_SetPriority)
-    i.main                                   0x08002be4   Section        0  main.o(i.main)
-    .constdata                               0x08002cd0   Section      552  font.o(.constdata)
-    .constdata                               0x08002ef8   Section        8  font.o(.constdata)
-    .constdata                               0x08002f00   Section       14  menu_app.o(.constdata)
-    hz                                       0x08002f00   Data           6  menu_app.o(.constdata)
-    angleValue                               0x08002f06   Data           8  menu_app.o(.constdata)
-    .constdata                               0x08002f0e   Section       18  stm32f1xx_hal_rcc.o(.constdata)
-    aPredivFactorTable                       0x08002f0e   Data           2  stm32f1xx_hal_rcc.o(.constdata)
-    aPLLMULFactorTable                       0x08002f10   Data          16  stm32f1xx_hal_rcc.o(.constdata)
-    .constdata                               0x08002f20   Section       16  system_stm32f1xx.o(.constdata)
-    .constdata                               0x08002f30   Section        8  system_stm32f1xx.o(.constdata)
-    .conststring                             0x08002f38   Section       56  menu_app.o(.conststring)
+    i.OLED_SendCmd                           0x08002620   Section        0  oled.o(i.OLED_SendCmd)
+    i.OLED_SetBits                           0x08002630   Section        0  oled.o(i.OLED_SetBits)
+    i.OLED_SetBits_Fine                      0x08002678   Section        0  oled.o(i.OLED_SetBits_Fine)
+    i.OLED_SetBlock                          0x080026e0   Section        0  oled.o(i.OLED_SetBlock)
+    i.OLED_SetByte_Fine                      0x08002768   Section        0  oled.o(i.OLED_SetByte_Fine)
+    i.OLED_ShowFrame                         0x080027b0   Section        0  oled.o(i.OLED_ShowFrame)
+    i.PendSV_Handler                         0x080027f8   Section        0  stm32f1xx_it.o(i.PendSV_Handler)
+    i.SPI_EndRxTxTransaction                 0x080027fa   Section        0  stm32f1xx_hal_spi.o(i.SPI_EndRxTxTransaction)
+    SPI_EndRxTxTransaction                   0x080027fb   Thumb Code    52  stm32f1xx_hal_spi.o(i.SPI_EndRxTxTransaction)
+    i.SPI_WaitFlagStateUntilTimeout          0x08002830   Section        0  stm32f1xx_hal_spi.o(i.SPI_WaitFlagStateUntilTimeout)
+    SPI_WaitFlagStateUntilTimeout            0x08002831   Thumb Code   180  stm32f1xx_hal_spi.o(i.SPI_WaitFlagStateUntilTimeout)
+    i.SVC_Handler                            0x080028e8   Section        0  stm32f1xx_it.o(i.SVC_Handler)
+    i.StartPulses                            0x080028ec   Section        0  menu_app.o(i.StartPulses)
+    StartPulses                              0x080028ed   Thumb Code   118  menu_app.o(i.StartPulses)
+    i.SysTick_Handler                        0x08002974   Section        0  stm32f1xx_it.o(i.SysTick_Handler)
+    i.SystemClock_Config                     0x08002978   Section        0  main.o(i.SystemClock_Config)
+    i.SystemInit                             0x080029d6   Section        0  system_stm32f1xx.o(i.SystemInit)
+    i.TIM1_UP_IRQHandler                     0x080029d8   Section        0  stm32f1xx_it.o(i.TIM1_UP_IRQHandler)
+    i.TIM_Base_SetConfig                     0x080029e4   Section        0  stm32f1xx_hal_tim.o(i.TIM_Base_SetConfig)
+    i.TIM_CCxChannelCmd                      0x08002a5c   Section        0  stm32f1xx_hal_tim.o(i.TIM_CCxChannelCmd)
+    i.TIM_OC1_SetConfig                      0x08002a78   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC1_SetConfig)
+    TIM_OC1_SetConfig                        0x08002a79   Thumb Code    74  stm32f1xx_hal_tim.o(i.TIM_OC1_SetConfig)
+    i.TIM_OC2_SetConfig                      0x08002ac8   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC2_SetConfig)
+    i.TIM_OC3_SetConfig                      0x08002b20   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC3_SetConfig)
+    TIM_OC3_SetConfig                        0x08002b21   Thumb Code    82  stm32f1xx_hal_tim.o(i.TIM_OC3_SetConfig)
+    i.TIM_OC4_SetConfig                      0x08002b78   Section        0  stm32f1xx_hal_tim.o(i.TIM_OC4_SetConfig)
+    TIM_OC4_SetConfig                        0x08002b79   Thumb Code    64  stm32f1xx_hal_tim.o(i.TIM_OC4_SetConfig)
+    i.UsageFault_Handler                     0x08002bbc   Section        0  stm32f1xx_it.o(i.UsageFault_Handler)
+    i.__NVIC_SetPriority                     0x08002bbe   Section        0  stm32f1xx_hal_cortex.o(i.__NVIC_SetPriority)
+    __NVIC_SetPriority                       0x08002bbf   Thumb Code    32  stm32f1xx_hal_cortex.o(i.__NVIC_SetPriority)
+    i.main                                   0x08002be0   Section        0  main.o(i.main)
+    .constdata                               0x08002ccc   Section      552  font.o(.constdata)
+    .constdata                               0x08002ef4   Section        8  font.o(.constdata)
+    .constdata                               0x08002efc   Section       14  menu_app.o(.constdata)
+    hz                                       0x08002efc   Data           6  menu_app.o(.constdata)
+    angleValue                               0x08002f02   Data           8  menu_app.o(.constdata)
+    .constdata                               0x08002f0a   Section       18  stm32f1xx_hal_rcc.o(.constdata)
+    aPredivFactorTable                       0x08002f0a   Data           2  stm32f1xx_hal_rcc.o(.constdata)
+    aPLLMULFactorTable                       0x08002f0c   Data          16  stm32f1xx_hal_rcc.o(.constdata)
+    .constdata                               0x08002f1c   Section       16  system_stm32f1xx.o(.constdata)
+    .constdata                               0x08002f2c   Section        8  system_stm32f1xx.o(.constdata)
+    .conststring                             0x08002f34   Section       56  menu_app.o(.conststring)
     .data                                    0x20000000   Section        4  oled.o(.data)
     temp                                     0x20000000   Data           1  oled.o(.data)
     temp                                     0x20000001   Data           1  oled.o(.data)
@@ -1942,30 +1942,30 @@ Image Symbol Table
     OLED_NewFrame                            0x080025a9   Thumb Code    10  oled.o(i.OLED_NewFrame)
     OLED_PrintASCIIChar                      0x080025b9   Thumb Code    32  oled.o(i.OLED_PrintASCIIChar)
     OLED_PrintASCIIString                    0x080025d9   Thumb Code    46  oled.o(i.OLED_PrintASCIIString)
-    OLED_Send                                0x08002609   Thumb Code    22  oled.o(i.OLED_Send)
-    OLED_SendCmd                             0x08002625   Thumb Code    12  oled.o(i.OLED_SendCmd)
-    OLED_SetBits                             0x08002635   Thumb Code    72  oled.o(i.OLED_SetBits)
-    OLED_SetBits_Fine                        0x0800267d   Thumb Code   104  oled.o(i.OLED_SetBits_Fine)
-    OLED_SetBlock                            0x080026e5   Thumb Code   136  oled.o(i.OLED_SetBlock)
-    OLED_SetByte_Fine                        0x0800276d   Thumb Code    64  oled.o(i.OLED_SetByte_Fine)
-    OLED_ShowFrame                           0x080027b5   Thumb Code    68  oled.o(i.OLED_ShowFrame)
-    PendSV_Handler                           0x080027fd   Thumb Code     2  stm32f1xx_it.o(i.PendSV_Handler)
-    SVC_Handler                              0x080028ed   Thumb Code     2  stm32f1xx_it.o(i.SVC_Handler)
-    SysTick_Handler                          0x08002979   Thumb Code     4  stm32f1xx_it.o(i.SysTick_Handler)
-    SystemClock_Config                       0x0800297d   Thumb Code    94  main.o(i.SystemClock_Config)
-    SystemInit                               0x080029db   Thumb Code     2  system_stm32f1xx.o(i.SystemInit)
-    TIM1_UP_IRQHandler                       0x080029dd   Thumb Code     6  stm32f1xx_it.o(i.TIM1_UP_IRQHandler)
-    TIM_Base_SetConfig                       0x080029e9   Thumb Code   108  stm32f1xx_hal_tim.o(i.TIM_Base_SetConfig)
-    TIM_CCxChannelCmd                        0x08002a61   Thumb Code    26  stm32f1xx_hal_tim.o(i.TIM_CCxChannelCmd)
-    TIM_OC2_SetConfig                        0x08002acd   Thumb Code    84  stm32f1xx_hal_tim.o(i.TIM_OC2_SetConfig)
-    UsageFault_Handler                       0x08002bc1   Thumb Code     2  stm32f1xx_it.o(i.UsageFault_Handler)
-    main                                     0x08002be5   Thumb Code   228  main.o(i.main)
-    ascii_8x6                                0x08002cd0   Data         552  font.o(.constdata)
-    afont8x6                                 0x08002ef8   Data           8  font.o(.constdata)
-    AHBPrescTable                            0x08002f20   Data          16  system_stm32f1xx.o(.constdata)
-    APBPrescTable                            0x08002f30   Data           8  system_stm32f1xx.o(.constdata)
-    Region$$Table$$Base                      0x08002f70   Number         0  anon$$obj.o(Region$$Table)
-    Region$$Table$$Limit                     0x08002f90   Number         0  anon$$obj.o(Region$$Table)
+    OLED_Send                                0x08002609   Thumb Code    20  oled.o(i.OLED_Send)
+    OLED_SendCmd                             0x08002621   Thumb Code    12  oled.o(i.OLED_SendCmd)
+    OLED_SetBits                             0x08002631   Thumb Code    72  oled.o(i.OLED_SetBits)
+    OLED_SetBits_Fine                        0x08002679   Thumb Code   104  oled.o(i.OLED_SetBits_Fine)
+    OLED_SetBlock                            0x080026e1   Thumb Code   136  oled.o(i.OLED_SetBlock)
+    OLED_SetByte_Fine                        0x08002769   Thumb Code    64  oled.o(i.OLED_SetByte_Fine)
+    OLED_ShowFrame                           0x080027b1   Thumb Code    68  oled.o(i.OLED_ShowFrame)
+    PendSV_Handler                           0x080027f9   Thumb Code     2  stm32f1xx_it.o(i.PendSV_Handler)
+    SVC_Handler                              0x080028e9   Thumb Code     2  stm32f1xx_it.o(i.SVC_Handler)
+    SysTick_Handler                          0x08002975   Thumb Code     4  stm32f1xx_it.o(i.SysTick_Handler)
+    SystemClock_Config                       0x08002979   Thumb Code    94  main.o(i.SystemClock_Config)
+    SystemInit                               0x080029d7   Thumb Code     2  system_stm32f1xx.o(i.SystemInit)
+    TIM1_UP_IRQHandler                       0x080029d9   Thumb Code     6  stm32f1xx_it.o(i.TIM1_UP_IRQHandler)
+    TIM_Base_SetConfig                       0x080029e5   Thumb Code   108  stm32f1xx_hal_tim.o(i.TIM_Base_SetConfig)
+    TIM_CCxChannelCmd                        0x08002a5d   Thumb Code    26  stm32f1xx_hal_tim.o(i.TIM_CCxChannelCmd)
+    TIM_OC2_SetConfig                        0x08002ac9   Thumb Code    84  stm32f1xx_hal_tim.o(i.TIM_OC2_SetConfig)
+    UsageFault_Handler                       0x08002bbd   Thumb Code     2  stm32f1xx_it.o(i.UsageFault_Handler)
+    main                                     0x08002be1   Thumb Code   228  main.o(i.main)
+    ascii_8x6                                0x08002ccc   Data         552  font.o(.constdata)
+    afont8x6                                 0x08002ef4   Data           8  font.o(.constdata)
+    AHBPrescTable                            0x08002f1c   Data          16  system_stm32f1xx.o(.constdata)
+    APBPrescTable                            0x08002f2c   Data           8  system_stm32f1xx.o(.constdata)
+    Region$$Table$$Base                      0x08002f6c   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x08002f8c   Number         0  anon$$obj.o(Region$$Table)
     sensorAngleValid                         0x20000040   Data           1  main.o(.data)
     sensorAngleRaw                           0x20000042   Data           2  main.o(.data)
     sensorAngleZeroRaw                       0x20000044   Data           2  main.o(.data)
@@ -1989,9 +1989,9 @@ Memory Map of the image
 
   Image Entry point : 0x080000ed
 
-  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00002fe8, Max: 0x00010000, ABSOLUTE)
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00002fe4, Max: 0x00010000, ABSOLUTE)
 
-    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x00002f90, Max: 0x00010000, ABSOLUTE)
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x00002f8c, Max: 0x00010000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
@@ -2147,57 +2147,57 @@ Memory Map of the image
     0x080025b8   0x080025b8   0x00000020   Code   RO           26    i.OLED_PrintASCIIChar  oled.o
     0x080025d8   0x080025d8   0x0000002e   Code   RO           27    i.OLED_PrintASCIIString  oled.o
     0x08002606   0x08002606   0x00000002   PAD
-    0x08002608   0x08002608   0x0000001c   Code   RO           29    i.OLED_Send         oled.o
-    0x08002624   0x08002624   0x00000010   Code   RO           30    i.OLED_SendCmd      oled.o
-    0x08002634   0x08002634   0x00000048   Code   RO           31    i.OLED_SetBits      oled.o
-    0x0800267c   0x0800267c   0x00000068   Code   RO           32    i.OLED_SetBits_Fine  oled.o
-    0x080026e4   0x080026e4   0x00000088   Code   RO           33    i.OLED_SetBlock     oled.o
-    0x0800276c   0x0800276c   0x00000048   Code   RO           35    i.OLED_SetByte_Fine  oled.o
-    0x080027b4   0x080027b4   0x00000048   Code   RO           38    i.OLED_ShowFrame    oled.o
-    0x080027fc   0x080027fc   0x00000002   Code   RO          632    i.PendSV_Handler    stm32f1xx_it.o
-    0x080027fe   0x080027fe   0x00000034   Code   RO         2231    i.SPI_EndRxTxTransaction  stm32f1xx_hal_spi.o
-    0x08002832   0x08002832   0x00000002   PAD
-    0x08002834   0x08002834   0x000000b8   Code   RO         2236    i.SPI_WaitFlagStateUntilTimeout  stm32f1xx_hal_spi.o
-    0x080028ec   0x080028ec   0x00000002   Code   RO          633    i.SVC_Handler       stm32f1xx_it.o
-    0x080028ee   0x080028ee   0x00000002   PAD
-    0x080028f0   0x080028f0   0x00000088   Code   RO          344    i.StartPulses       menu_app.o
-    0x08002978   0x08002978   0x00000004   Code   RO          634    i.SysTick_Handler   stm32f1xx_it.o
-    0x0800297c   0x0800297c   0x0000005e   Code   RO          413    i.SystemClock_Config  main.o
-    0x080029da   0x080029da   0x00000002   Code   RO         3478    i.SystemInit        system_stm32f1xx.o
-    0x080029dc   0x080029dc   0x0000000c   Code   RO          635    i.TIM1_UP_IRQHandler  stm32f1xx_it.o
-    0x080029e8   0x080029e8   0x00000078   Code   RO         2599    i.TIM_Base_SetConfig  stm32f1xx_hal_tim.o
-    0x08002a60   0x08002a60   0x0000001a   Code   RO         2600    i.TIM_CCxChannelCmd  stm32f1xx_hal_tim.o
-    0x08002a7a   0x08002a7a   0x00000002   PAD
-    0x08002a7c   0x08002a7c   0x00000050   Code   RO         2612    i.TIM_OC1_SetConfig  stm32f1xx_hal_tim.o
-    0x08002acc   0x08002acc   0x00000058   Code   RO         2613    i.TIM_OC2_SetConfig  stm32f1xx_hal_tim.o
-    0x08002b24   0x08002b24   0x00000058   Code   RO         2614    i.TIM_OC3_SetConfig  stm32f1xx_hal_tim.o
-    0x08002b7c   0x08002b7c   0x00000044   Code   RO         2615    i.TIM_OC4_SetConfig  stm32f1xx_hal_tim.o
-    0x08002bc0   0x08002bc0   0x00000002   Code   RO          636    i.UsageFault_Handler  stm32f1xx_it.o
-    0x08002bc2   0x08002bc2   0x00000020   Code   RO         1695    i.__NVIC_SetPriority  stm32f1xx_hal_cortex.o
-    0x08002be2   0x08002be2   0x00000002   PAD
-    0x08002be4   0x08002be4   0x000000ec   Code   RO          414    i.main              main.o
-    0x08002cd0   0x08002cd0   0x00000228   Data   RO          304    .constdata          font.o
-    0x08002ef8   0x08002ef8   0x00000008   Data   RO          305    .constdata          font.o
-    0x08002f00   0x08002f00   0x0000000e   Data   RO          345    .constdata          menu_app.o
-    0x08002f0e   0x08002f0e   0x00000012   Data   RO         1393    .constdata          stm32f1xx_hal_rcc.o
-    0x08002f20   0x08002f20   0x00000010   Data   RO         3479    .constdata          system_stm32f1xx.o
-    0x08002f30   0x08002f30   0x00000008   Data   RO         3480    .constdata          system_stm32f1xx.o
-    0x08002f38   0x08002f38   0x00000038   Data   RO          346    .conststring        menu_app.o
-    0x08002f70   0x08002f70   0x00000020   Data   RO         3752    Region$$Table       anon$$obj.o
+    0x08002608   0x08002608   0x00000018   Code   RO           29    i.OLED_Send         oled.o
+    0x08002620   0x08002620   0x00000010   Code   RO           30    i.OLED_SendCmd      oled.o
+    0x08002630   0x08002630   0x00000048   Code   RO           31    i.OLED_SetBits      oled.o
+    0x08002678   0x08002678   0x00000068   Code   RO           32    i.OLED_SetBits_Fine  oled.o
+    0x080026e0   0x080026e0   0x00000088   Code   RO           33    i.OLED_SetBlock     oled.o
+    0x08002768   0x08002768   0x00000048   Code   RO           35    i.OLED_SetByte_Fine  oled.o
+    0x080027b0   0x080027b0   0x00000048   Code   RO           38    i.OLED_ShowFrame    oled.o
+    0x080027f8   0x080027f8   0x00000002   Code   RO          632    i.PendSV_Handler    stm32f1xx_it.o
+    0x080027fa   0x080027fa   0x00000034   Code   RO         2231    i.SPI_EndRxTxTransaction  stm32f1xx_hal_spi.o
+    0x0800282e   0x0800282e   0x00000002   PAD
+    0x08002830   0x08002830   0x000000b8   Code   RO         2236    i.SPI_WaitFlagStateUntilTimeout  stm32f1xx_hal_spi.o
+    0x080028e8   0x080028e8   0x00000002   Code   RO          633    i.SVC_Handler       stm32f1xx_it.o
+    0x080028ea   0x080028ea   0x00000002   PAD
+    0x080028ec   0x080028ec   0x00000088   Code   RO          344    i.StartPulses       menu_app.o
+    0x08002974   0x08002974   0x00000004   Code   RO          634    i.SysTick_Handler   stm32f1xx_it.o
+    0x08002978   0x08002978   0x0000005e   Code   RO          413    i.SystemClock_Config  main.o
+    0x080029d6   0x080029d6   0x00000002   Code   RO         3478    i.SystemInit        system_stm32f1xx.o
+    0x080029d8   0x080029d8   0x0000000c   Code   RO          635    i.TIM1_UP_IRQHandler  stm32f1xx_it.o
+    0x080029e4   0x080029e4   0x00000078   Code   RO         2599    i.TIM_Base_SetConfig  stm32f1xx_hal_tim.o
+    0x08002a5c   0x08002a5c   0x0000001a   Code   RO         2600    i.TIM_CCxChannelCmd  stm32f1xx_hal_tim.o
+    0x08002a76   0x08002a76   0x00000002   PAD
+    0x08002a78   0x08002a78   0x00000050   Code   RO         2612    i.TIM_OC1_SetConfig  stm32f1xx_hal_tim.o
+    0x08002ac8   0x08002ac8   0x00000058   Code   RO         2613    i.TIM_OC2_SetConfig  stm32f1xx_hal_tim.o
+    0x08002b20   0x08002b20   0x00000058   Code   RO         2614    i.TIM_OC3_SetConfig  stm32f1xx_hal_tim.o
+    0x08002b78   0x08002b78   0x00000044   Code   RO         2615    i.TIM_OC4_SetConfig  stm32f1xx_hal_tim.o
+    0x08002bbc   0x08002bbc   0x00000002   Code   RO          636    i.UsageFault_Handler  stm32f1xx_it.o
+    0x08002bbe   0x08002bbe   0x00000020   Code   RO         1695    i.__NVIC_SetPriority  stm32f1xx_hal_cortex.o
+    0x08002bde   0x08002bde   0x00000002   PAD
+    0x08002be0   0x08002be0   0x000000ec   Code   RO          414    i.main              main.o
+    0x08002ccc   0x08002ccc   0x00000228   Data   RO          304    .constdata          font.o
+    0x08002ef4   0x08002ef4   0x00000008   Data   RO          305    .constdata          font.o
+    0x08002efc   0x08002efc   0x0000000e   Data   RO          345    .constdata          menu_app.o
+    0x08002f0a   0x08002f0a   0x00000012   Data   RO         1393    .constdata          stm32f1xx_hal_rcc.o
+    0x08002f1c   0x08002f1c   0x00000010   Data   RO         3479    .constdata          system_stm32f1xx.o
+    0x08002f2c   0x08002f2c   0x00000008   Data   RO         3480    .constdata          system_stm32f1xx.o
+    0x08002f34   0x08002f34   0x00000038   Data   RO          346    .conststring        menu_app.o
+    0x08002f6c   0x08002f6c   0x00000020   Data   RO         3752    Region$$Table       anon$$obj.o
 
 
-    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x08002f90, Size: 0x00000c88, Max: 0x00005000, ABSOLUTE)
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x08002f8c, Size: 0x00000c88, Max: 0x00005000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
-    0x20000000   0x08002f90   0x00000004   Data   RW           41    .data               oled.o
-    0x20000004   0x08002f94   0x0000003c   Data   RW          347    .data               menu_app.o
-    0x20000040   0x08002fd0   0x00000006   Data   RW          415    .data               main.o
-    0x20000046   0x08002fd6   0x00000002   PAD
-    0x20000048   0x08002fd8   0x0000000c   Data   RW         1230    .data               stm32f1xx_hal.o
-    0x20000054   0x08002fe4   0x00000004   Data   RW         3481    .data               system_stm32f1xx.o
+    0x20000000   0x08002f8c   0x00000004   Data   RW           41    .data               oled.o
+    0x20000004   0x08002f90   0x0000003c   Data   RW          347    .data               menu_app.o
+    0x20000040   0x08002fcc   0x00000006   Data   RW          415    .data               main.o
+    0x20000046   0x08002fd2   0x00000002   PAD
+    0x20000048   0x08002fd4   0x0000000c   Data   RW         1230    .data               stm32f1xx_hal.o
+    0x20000054   0x08002fe0   0x00000004   Data   RW         3481    .data               system_stm32f1xx.o
     0x20000058        -       0x00000481   Zero   RW           40    .bss                oled.o
-    0x200004d9   0x08002fe8   0x00000003   PAD
+    0x200004d9   0x08002fe4   0x00000003   PAD
     0x200004dc        -       0x00000054   Zero   RW          485    .bss                i2c.o
     0x20000530        -       0x000000b0   Zero   RW          529    .bss                spi.o
     0x200005e0        -       0x00000048   Zero   RW          583    .bss                tim.o
@@ -2218,7 +2218,7 @@ Image component sizes
        156         26          0          0         84       1553   i2c.o
        334          8          0          6          0       2837   main.o
       1404        358         70         60          0       5326   menu_app.o
-       776         28          0          4       1153     441361   oled.o
+       772         26          0          4       1153     441361   oled.o
        500         50          0          0        176       3008   spi.o
         64         26        236          0       1536        788   startup_stm32f103xb.o
        164         28          0         12          0       5761   stm32f1xx_hal.o
@@ -2235,7 +2235,7 @@ Image component sizes
        292         32          0          0         72       2211   tim.o
 
     ----------------------------------------------------------------------
-      9930        812        940         88       3024     538039   Object Totals
+      9926        810        940         88       3024     538039   Object Totals
          0          0         32          0          0          0   (incl. Generated)
         26          0          0          2          3          0   (incl. Padding)
 
@@ -2300,15 +2300,15 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
 
-     11236        856        940         88       3120     534259   Grand Totals
-     11236        856        940         88       3120     534259   ELF Image Totals
-     11236        856        940         88          0          0   ROM Totals
+     11232        854        940         88       3120     534259   Grand Totals
+     11232        854        940         88       3120     534259   ELF Image Totals
+     11232        854        940         88          0          0   ROM Totals
 
 ==============================================================================
 
-    Total RO  Size (Code + RO Data)                12176 (  11.89kB)
+    Total RO  Size (Code + RO Data)                12172 (  11.89kB)
     Total RW  Size (RW Data + ZI Data)              3208 (   3.13kB)
-    Total ROM Size (Code + RO Data + RW Data)      12264 (  11.98kB)
+    Total ROM Size (Code + RO Data + RW Data)      12260 (  11.97kB)
 
 ==============================================================================
 
