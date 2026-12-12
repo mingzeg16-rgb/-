@@ -35,3 +35,5 @@ objects\menu_app.o: ../Core/Inc/oled.h
 objects\menu_app.o: ../Core/Inc/font.h
 objects\menu_app.o: D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 objects\menu_app.o: D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+objects\menu_app.o: D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+objects\menu_app.o: D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
