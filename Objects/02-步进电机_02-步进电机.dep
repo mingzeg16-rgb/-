@@ -1,12 +1,12 @@
 Dependencies for Project '02-步进电机', Target '02-步进电机': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
-F (startup_stm32f103xb.s)(0x6B14E837)(--cpu Cortex-M3 -g --apcs=interwork -I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 543" --pd "STM32F10X_MD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xb.lst --xref -o .\objects\startup_stm32f103xb.o --depend .\objects\startup_stm32f103xb.d)
-F (..\Core\Src\oled.c)(0x6B13F50A)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\oled.o --omf_browse .\objects\oled.crf --depend .\objects\oled.d)
+F (startup_stm32f103xb.s)(0x6B13B8CF)(--cpu Cortex-M3 -g --apcs=interwork -I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 543" --pd "STM32F10X_MD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xb.lst --xref -o objects\startup_stm32f103xb.o --depend objects\startup_stm32f103xb.d)
+F (..\Core\Src\oled.c)(0x6B13F50A)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\oled.o --omf_browse objects\oled.crf --depend objects\oled.d)
 I (../Core/Inc/oled.h)(0x6AF1CADD)
 I (../Core/Inc/font.h)(0x6AF1C453)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6A76FEAC)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x6A76FEAD)
-I (../Core/Inc/main.h)(0x6B150FB6)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -37,15 +37,15 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
 I (../Core/Inc/i2c.h)(0x6AEE9EAD)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\math.h)(0x6A76FEA7)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x6A76FEAC)
-F (..\Core\Src\font.c)(0x6AF1C49B)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\font.o --omf_browse .\objects\font.crf --depend .\objects\font.d)
+F (..\Core\Src\font.c)(0x6AF1C49B)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\font.o --omf_browse objects\font.crf --depend objects\font.d)
 I (../Core/Inc/font.h)(0x6AF1C453)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6A76FEAC)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x6A76FEAD)
-F (..\Core\Src\key.c)(0x6AF19C37)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
+F (..\Core\Src\key.c)(0x6AF19C37)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\key.o --omf_browse objects\key.crf --depend objects\key.d)
 I (../Core/Inc/key.h)(0x6AF19C3F)
-F (..\Core\Src\menu_app.c)(0x6B150E65)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\menu_app.o --omf_browse .\objects\menu_app.crf --depend .\objects\menu_app.d)
+F (..\Core\Src\menu_app.c)(0x6B13F50A)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\menu_app.o --omf_browse objects\menu_app.crf --depend objects\menu_app.d)
 I (../Core/Inc/menu_app.h)(0x6AF19B74)
-I (../Core/Inc/main.h)(0x6B150FB6)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -79,10 +79,8 @@ I (../Core/Inc/oled.h)(0x6AF1CADD)
 I (../Core/Inc/font.h)(0x6AF1C453)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x6A76FEAD)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x6A76FEAC)
-I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x6A76FEAC)
-I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\math.h)(0x6A76FEA7)
-F (../Core/Src/main.c)(0x6B1503FE)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
-I (../Core/Inc/main.h)(0x6B150FB6)
+F (../Core/Src/main.c)(0x6B13EC39)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\main.o --omf_browse objects\main.crf --depend objects\main.d)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -112,16 +110,16 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
 I (../Core/Inc/i2c.h)(0x6AEE9EAD)
-I (../Core/Inc/spi.h)(0x6B150304)
+I (../Core/Inc/spi.h)(0x6B13B9E1)
 I (../Core/Inc/tim.h)(0x6AF070FB)
 I (../Core/Inc/gpio.h)(0x6AEE9EAD)
 I (../Core/Inc/oled.h)(0x6AF1CADD)
 I (../Core/Inc/font.h)(0x6AF1C453)
 I (D:\Users\THUNDEROBOT\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x6A76FEAD)
 I (../Core/Inc/menu_app.h)(0x6AF19B74)
-F (../Core/Src/gpio.c)(0x6B150304)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+F (../Core/Src/gpio.c)(0x6B13C404)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\gpio.o --omf_browse objects\gpio.crf --depend objects\gpio.d)
 I (../Core/Inc/gpio.h)(0x6AEE9EAD)
-I (../Core/Inc/main.h)(0x6B150FB6)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -150,9 +148,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Core/Src/i2c.c)(0x6AEE9EAD)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\i2c.o --omf_browse .\objects\i2c.crf --depend .\objects\i2c.d)
+F (../Core/Src/i2c.c)(0x6AEE9EAD)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\i2c.o --omf_browse objects\i2c.crf --depend objects\i2c.d)
 I (../Core/Inc/i2c.h)(0x6AEE9EAD)
-I (../Core/Inc/main.h)(0x6B150FB6)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -181,9 +179,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Core/Src/spi.c)(0x6B150673)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\spi.o --omf_browse .\objects\spi.crf --depend .\objects\spi.d)
-I (../Core/Inc/spi.h)(0x6B150304)
-I (../Core/Inc/main.h)(0x6B150FB6)
+F (../Core/Src/spi.c)(0x6B13CA35)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\spi.o --omf_browse objects\spi.crf --depend objects\spi.d)
+I (../Core/Inc/spi.h)(0x6B13B9E1)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -212,9 +210,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Core/Src/tim.c)(0x6B15107C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\tim.o --omf_browse .\objects\tim.crf --depend .\objects\tim.d)
+F (../Core/Src/tim.c)(0x6B13B75D)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\tim.o --omf_browse objects\tim.crf --depend objects\tim.d)
 I (../Core/Inc/tim.h)(0x6AF070FB)
-I (../Core/Inc/main.h)(0x6B150FB6)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -243,8 +241,8 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Core/Src/stm32f1xx_it.c)(0x6B1508CA)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_it.o --omf_browse .\objects\stm32f1xx_it.crf --depend .\objects\stm32f1xx_it.d)
-I (../Core/Inc/main.h)(0x6B150FB6)
+F (../Core/Src/stm32f1xx_it.c)(0x6B13BCA0)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_it.o --omf_browse objects\stm32f1xx_it.crf --depend objects\stm32f1xx_it.d)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -275,8 +273,8 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_it.h)(0x6AEE9EAD)
 I (../Core/Inc/tim.h)(0x6AF070FB)
-F (../Core/Src/stm32f1xx_hal_msp.c)(0x6AF18CFE)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_msp.o --omf_browse .\objects\stm32f1xx_hal_msp.crf --depend .\objects\stm32f1xx_hal_msp.d)
-I (../Core/Inc/main.h)(0x6B150FB6)
+F (../Core/Src/stm32f1xx_hal_msp.c)(0x6AF18CFE)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_msp.o --omf_browse objects\stm32f1xx_hal_msp.crf --depend objects\stm32f1xx_hal_msp.d)
+I (../Core/Inc/main.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -305,7 +303,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_gpio_ex.o --omf_browse .\objects\stm32f1xx_hal_gpio_ex.crf --depend .\objects\stm32f1xx_hal_gpio_ex.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_gpio_ex.o --omf_browse objects\stm32f1xx_hal_gpio_ex.crf --depend objects\stm32f1xx_hal_gpio_ex.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -334,7 +332,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_i2c.o --omf_browse .\objects\stm32f1xx_hal_i2c.crf --depend .\objects\stm32f1xx_hal_i2c.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_i2c.o --omf_browse objects\stm32f1xx_hal_i2c.crf --depend objects\stm32f1xx_hal_i2c.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -363,7 +361,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal.o --omf_browse .\objects\stm32f1xx_hal.crf --depend .\objects\stm32f1xx_hal.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal.o --omf_browse objects\stm32f1xx_hal.crf --depend objects\stm32f1xx_hal.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -392,7 +390,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_rcc.o --omf_browse .\objects\stm32f1xx_hal_rcc.crf --depend .\objects\stm32f1xx_hal_rcc.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_rcc.o --omf_browse objects\stm32f1xx_hal_rcc.crf --depend objects\stm32f1xx_hal_rcc.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -421,7 +419,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_rcc_ex.o --omf_browse .\objects\stm32f1xx_hal_rcc_ex.crf --depend .\objects\stm32f1xx_hal_rcc_ex.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_rcc_ex.o --omf_browse objects\stm32f1xx_hal_rcc_ex.crf --depend objects\stm32f1xx_hal_rcc_ex.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -450,7 +448,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_gpio.o --omf_browse .\objects\stm32f1xx_hal_gpio.crf --depend .\objects\stm32f1xx_hal_gpio.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_gpio.o --omf_browse objects\stm32f1xx_hal_gpio.crf --depend objects\stm32f1xx_hal_gpio.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -479,7 +477,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_dma.o --omf_browse .\objects\stm32f1xx_hal_dma.crf --depend .\objects\stm32f1xx_hal_dma.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_dma.o --omf_browse objects\stm32f1xx_hal_dma.crf --depend objects\stm32f1xx_hal_dma.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -508,7 +506,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_cortex.o --omf_browse .\objects\stm32f1xx_hal_cortex.crf --depend .\objects\stm32f1xx_hal_cortex.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_cortex.o --omf_browse objects\stm32f1xx_hal_cortex.crf --depend objects\stm32f1xx_hal_cortex.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -537,7 +535,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_pwr.o --omf_browse .\objects\stm32f1xx_hal_pwr.crf --depend .\objects\stm32f1xx_hal_pwr.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_pwr.o --omf_browse objects\stm32f1xx_hal_pwr.crf --depend objects\stm32f1xx_hal_pwr.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -566,7 +564,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_flash.o --omf_browse .\objects\stm32f1xx_hal_flash.crf --depend .\objects\stm32f1xx_hal_flash.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_flash.o --omf_browse objects\stm32f1xx_hal_flash.crf --depend objects\stm32f1xx_hal_flash.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -595,7 +593,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_flash_ex.o --omf_browse .\objects\stm32f1xx_hal_flash_ex.crf --depend .\objects\stm32f1xx_hal_flash_ex.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_flash_ex.o --omf_browse objects\stm32f1xx_hal_flash_ex.crf --depend objects\stm32f1xx_hal_flash_ex.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -624,7 +622,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_exti.o --omf_browse .\objects\stm32f1xx_hal_exti.crf --depend .\objects\stm32f1xx_hal_exti.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_exti.o --omf_browse objects\stm32f1xx_hal_exti.crf --depend objects\stm32f1xx_hal_exti.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -653,7 +651,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_spi.o --omf_browse .\objects\stm32f1xx_hal_spi.crf --depend .\objects\stm32f1xx_hal_spi.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_spi.o --omf_browse objects\stm32f1xx_hal_spi.crf --depend objects\stm32f1xx_hal_spi.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -682,7 +680,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_tim.o --omf_browse .\objects\stm32f1xx_hal_tim.crf --depend .\objects\stm32f1xx_hal_tim.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_tim.o --omf_browse objects\stm32f1xx_hal_tim.crf --depend objects\stm32f1xx_hal_tim.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -711,7 +709,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\stm32f1xx_hal_tim_ex.o --omf_browse .\objects\stm32f1xx_hal_tim_ex.crf --depend .\objects\stm32f1xx_hal_tim_ex.d)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\stm32f1xx_hal_tim_ex.o --omf_browse objects\stm32f1xx_hal_tim_ex.crf --depend objects\stm32f1xx_hal_tim_ex.d)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A7D926C)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6B13B75D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A7D926C)
@@ -740,7 +738,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x6A7D926C)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x6A7D926C)
-F (../Core/Src/system_stm32f1xx.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O1 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\objects\system_stm32f1xx.o --omf_browse .\objects\system_stm32f1xx.crf --depend .\objects\system_stm32f1xx.d)
+F (../Core/Src/system_stm32f1xx.c)(0x6A7D926C)(--c99 -c --cpu Cortex-M3 -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_02-________-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Users\THUNDEROBOT\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o objects\system_stm32f1xx.o --omf_browse objects\system_stm32f1xx.crf --depend objects\system_stm32f1xx.d)
 I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A7D926C)
 I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A7D926C)
 I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A7D9264)
